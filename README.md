@@ -136,6 +136,7 @@ python3 -m http.server 8000 --directory docs
 
 - National Cybersecurity Authority, Operational Technology Cybersecurity Controls (OTCC-1:2022)
 - National Cybersecurity Authority, Essential Cybersecurity Controls (ECC-2:2024)
+- National Cybersecurity Authority, Classification Schedule of Cybersecurity Violations and Corresponding Penalties (October 2026)
 - NIST SP 800-82 Guide to Operational Technology Security
 - NIST SP 800-61 Computer Security Incident Handling Guide
 - ISA and IEC 62443 series for industrial automation and control systems security
