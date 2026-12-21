@@ -228,8 +228,8 @@ main { padding-block: 1.8rem 3rem; }
 .status-disruption .st-badge { background: var(--warn-dim); color: var(--warn); }
 
 /* Schematic */
-.schematic-card { padding: 0.6rem; overflow: hidden; }
-.schematic { width: 100%; height: auto; display: block; }
+.schematic-card { padding: 0.6rem; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
+.schematic { width: 100%; min-width: 760px; height: auto; display: block; }
 .unit-box { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1.5; transition: stroke 0.3s, fill 0.3s; }
 .unit-box.warn { stroke: var(--warn); fill: color-mix(in srgb, var(--warn) 12%, var(--surface-2)); }
 .unit-box.trip { stroke: var(--info); fill: color-mix(in srgb, var(--info) 12%, var(--surface-2)); }
@@ -301,6 +301,10 @@ html[data-theme="light"] .unit-crit { fill: var(--brand); }
 .step.open .step-ico { background: var(--danger-dim); color: var(--danger); }
 .step.pending .step-ico { background: var(--line); color: var(--faint); }
 .step.pending { opacity: 0.6; }
+.kill.quiet .step { animation: none; }
+.step.now { opacity: 1; border-color: var(--brand-bright); }
+.step.now .step-ico { background: var(--brand-bright); color: var(--bg); animation: pulse 1.1s ease-in-out infinite; }
+#kill, #status-banner, .outcome { scroll-margin-top: 4.5rem; }
 .step-title { font-weight: 700; }
 .step-sum { color: var(--muted); font-size: 0.88rem; margin-top: 0.1rem; }
 .step-meta { margin-top: 0.35rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }

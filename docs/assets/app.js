@@ -333,20 +333,40 @@ function sisPanel() {
 // ----- kill chain -----
 function renderKillChain() {
   const plan = S.sim.plan; const sc = plan.scenario;
-  const wrap = el('div', { class: 'kill' });
+  const wrap = el('div', { class: 'kill', id: 'kill' });
   wrap.append(el('div', { class: 'kill-h' }, [
     el('h3', {}, t('kill.title')),
     el('span', { class: 'kill-insp', text: `${t('kill.inspiration')}: ${L(sc.inspiration)}` }),
   ]));
   const ul = el('ul', { class: 'steps' });
-  for (const step of plan.steps) {
-    ul.append(renderStep(step));
-  }
+  // While the attack plays, steps are revealed one by one; the rest wait their turn.
+  const live = !S.sim.done;
+  plan.steps.forEach((step, i) => {
+    if (live && i >= S.sim.shown) ul.append(renderStep({ ...step, state: 'pending', blockedBy: [], detectedBy: [] }, i === S.sim.shown && step.state !== 'pending'));
+    else ul.append(renderStep(step, false));
+  });
   wrap.append(ul);
   return wrap;
 }
 
-function renderStep(step) {
+function refreshKillChain() {
+  const old = document.getElementById('kill');
+  if (!old) return;
+  const fresh = renderKillChain();
+  fresh.classList.add('quiet');
+  old.replaceWith(fresh);
+  const now = document.querySelector('#kill .step.now') || document.querySelector(`#kill .step:nth-child(${S.sim.shown})`);
+  if (now) reveal(now, 'nearest');
+}
+
+// Bring a part of the range into view so a launch is never played out of sight.
+function reveal(node, block) {
+  if (!node || !node.scrollIntoView) return;
+  const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  node.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block, inline: 'nearest' });
+}
+
+function renderStep(step, now) {
   const stateLabel = { blocked: t('kill.blocked'), detected: t('kill.detected'), open: t('kill.open'), pending: t('kill.pending') }[step.state];
   const ico = { blocked: '\u2713', detected: '!', open: '\u2717', pending: '\u00b7' }[step.state];
   const meta = el('div', { class: 'step-meta' });
@@ -358,7 +378,7 @@ function renderStep(step) {
   for (const id of step.blockedBy) meta.append(el('span', { class: 'chip block', text: `${t('kill.blockedBy')}: ${L(index(S.b).controls.get(id))}` }));
   for (const id of step.detectedBy) meta.append(el('span', { class: 'chip detect', text: `${t('kill.detectedBy')}: ${L(index(S.b).controls.get(id))}` }));
 
-  return el('li', { class: `step ${step.state}` }, [
+  return el('li', { class: `step ${step.state}${now ? ' now' : ''}` }, [
     el('span', { class: 'step-ico', text: ico }),
     el('div', {}, [
       el('div', { class: 'step-title', text: L(step) }),
@@ -437,18 +457,40 @@ function renderPlaybook() {
 // ----- sim control -----
 function launchSim() {
   stopTimer();
-  S.sim = { plan: planScenario(S.b, S.scenarioId, [...S.enabled]), state: initialState(S.b), timer: null, done: false };
-  render();
+  S.sim = { plan: planScenario(S.b, S.scenarioId, [...S.enabled]), state: initialState(S.b), timer: null, done: false, shown: 0 };
+  const active = S.sim.plan.steps.filter((s) => s.state !== 'pending').length;
   const tick = () => {
+    // first the attack walks its path step by step, then the process responds
+    if (S.sim.shown < active) {
+      S.sim.shown += 1;
+      refreshKillChain();
+      if (S.sim.shown === active) focusProcess();
+      return;
+    }
     S.sim.state = stepSim(S.b, S.sim.state, S.sim.plan);
     updateSchematic();
     if (S.sim.state.done) {
       stopTimer();
       S.sim.done = true;
       render();
+      reveal(document.querySelector('.outcome'), 'start');
     }
   };
-  S.sim.timer = window.setInterval(tick, 720);
+  S.sim.timer = window.setInterval(tick, 900);
+  render();
+  reveal(document.getElementById('kill'), 'start');
+}
+function focusProcess() {
+  const sc = S.sim.plan.scenario;
+  if (!S.sim.plan.reachedCritical) return;
+  const unit = S.b.plant.units.find((u) => displayVarKey(u) === sc.target_var);
+  const box = unit && document.getElementById(`box-${unit.id}`);
+  const card = document.querySelector('.schematic-card');
+  if (box && card) {
+    const b = box.getBoundingClientRect(); const c = card.getBoundingClientRect();
+    card.scrollLeft += (b.left + b.width / 2) - (c.left + c.width / 2);
+  }
+  window.setTimeout(() => reveal(document.getElementById('status-banner'), 'start'), 500);
 }
 function stopTimer() { if (S.sim && S.sim.timer) { clearInterval(S.sim.timer); S.sim.timer = null; } }
 function stopSim() { stopTimer(); if (S.sim) { S.sim.done = true; } render(); }

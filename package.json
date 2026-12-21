@@ -1,6 +1,6 @@
 {
   "name": "dir",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Dir' is an open source seawater desalination plant cyber range for Saudi Arabia, with a live process simulation, defensive controls mapped to IEC 62443 and the NCA OT controls, MITRE ATT&CK for ICS attack paths and NCA incident playbooks, plus an MCP server.",
   "type": "module",
   "bin": { "dir": "mcp/server.mjs" },
