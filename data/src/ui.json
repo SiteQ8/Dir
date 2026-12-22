@@ -3,10 +3,6 @@
     "en": "A cyber range for a seawater desalination plant in Saudi Arabia",
     "ar": "ميدان سيبراني للتدريب على حماية محطة تحلية في السعودية"
   },
-  "mast.source": {
-    "en": "Choose the plant's defenses, launch an attack on it and see what happens. Every defense is tied to the Saudi NCA controls for operational technology and to IEC 62443, and every attack step to MITRE ATT&CK for ICS.",
-    "ar": "تختار دفاعات المحطة، ثم تبدأ عليها هجوما وترى ما يحدث، وكل دفاع مربوط بضوابط الهيئة الوطنية للأمن السيبراني للأنظمة التشغيلية وبمعيار IEC 62443، وكل خطوة هجوم مربوطة بإطار MITRE ATT&CK."
-  },
   "skip": {
     "en": "Skip to the content",
     "ar": "انتقل إلى المحتوى"
@@ -480,8 +476,8 @@
     "ar": "درع من إعداد علي العنزي، وتستخدم معلوماته في تحديث كتابيه عن الأمن السيبراني في الخليج العربي."
   },
   "about.book": {
-    "en": "What Dir' adds to the book",
-    "ar": "ما يضيفه درع إلى الكتاب"
+    "en": "How Dir' works",
+    "ar": "كيف يعمل درع"
   },
   "about.sources": {
     "en": "Sources",

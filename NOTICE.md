@@ -17,4 +17,4 @@ The range is built on public documents, and the text in it is our own.
 
 ## Fonts
 
-Readex Pro and Alexandria are licensed under the SIL Open Font License, Version 1.1. See docs/fonts/OFL.txt and docs/about/fonts/OFL.txt.
+Kufam, Instrument Sans and Noto Sans Arabic are licensed under the SIL Open Font License, Version 1.1. See docs/fonts/OFL.txt.
