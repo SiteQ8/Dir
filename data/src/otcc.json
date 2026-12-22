@@ -19,7 +19,7 @@
   {
    "id": "4",
    "en": "Third-Party Cybersecurity",
-   "ar": "الأمن السيبراني للأطراف الخارجية"
+   "ar": "الأمن السيبراني المتعلق بالأطراف الخارجية"
   }
  ],
  "subdomains": [
@@ -27,7 +27,7 @@
    "id": "1-1",
    "domain": "1",
    "title_en": "Cybersecurity Policies and Procedures",
-   "title_ar": "سياسات الأمن السيبراني وإجراءاته",
+   "title_ar": "سياسات وإجراءات الأمن السيبراني",
    "objective_en": "To ensure that OT/ICS cybersecurity requirements are documented, communicated, and complied with by the organization as per related laws and regulations, and organizational requirements.",
    "objective_ar": "توثيق متطلبات الأمن السيبراني للأنظمة التشغيلية ونشرها والالتزام بها."
   },
@@ -35,7 +35,7 @@
    "id": "1-2",
    "domain": "1",
    "title_en": "Cybersecurity Roles and Responsibilities",
-   "title_ar": "أدوار الأمن السيبراني ومسؤولياته",
+   "title_ar": "أدوار ومسؤوليات الأمن السيبراني",
    "objective_en": "To ensure that roles and responsibilities are defined for all parties participating in implementing the OTCC within the organization.",
    "objective_ar": "تحديد الأدوار والمسؤوليات لكل من يشارك في تطبيق ضوابط الأنظمة التشغيلية."
   },
@@ -51,7 +51,7 @@
    "id": "1-4",
    "domain": "1",
    "title_en": "Cybersecurity in Industrial Control System Project Management",
-   "title_ar": "الأمن السيبراني في إدارة مشاريع أنظمة التحكم الصناعي",
+   "title_ar": "الأمن السيبراني ضمن إدارة مشاريع أنظمة التحكم الصناعي",
    "objective_en": "To ensure that cybersecurity requirements are included in project management methodology and procedures in order to maintain safe operations, confidentiality, integrity, and availability of OT/ICS assets.",
    "objective_ar": "تضمين متطلبات الأمن السيبراني في إدارة مشاريع الأنظمة التشغيلية للحفاظ على تشغيل آمن."
   },
@@ -59,7 +59,7 @@
    "id": "1-5",
    "domain": "1",
    "title_en": "Cybersecurity in Change Management",
-   "title_ar": "الأمن السيبراني في إدارة التغيير",
+   "title_ar": "الأمن السيبراني ضمن إدارة التغيير",
    "objective_en": "To ensure that cybersecurity requirements are included in change management methodology and procedures in order to maintain safe implementation of change requests in the OT/ICS environment.",
    "objective_ar": "تضمين متطلبات الأمن السيبراني في إدارة التغيير لتطبيق آمن لطلبات التغيير في بيئة الأنظمة التشغيلية."
   },
@@ -75,7 +75,7 @@
    "id": "1-7",
    "domain": "1",
    "title_en": "Cybersecurity in Human Resources",
-   "title_ar": "الأمن السيبراني في الموارد البشرية",
+   "title_ar": "الأمن السيبراني المتعلق بالموارد البشرية",
    "objective_en": "To ensure that cybersecurity risks and requirements related to OT/ICS personnel are managed efficiently prior to employment, during employment, and after termination as per organizational policies and procedures.",
    "objective_ar": "إدارة مخاطر الأمن السيبراني المتعلقة بالعاملين في الأنظمة التشغيلية قبل الخدمة وأثناءها وبعدها."
   },
@@ -99,7 +99,7 @@
    "id": "2-2",
    "domain": "2",
    "title_en": "Identity and Access Management",
-   "title_ar": "إدارة الهويات والصلاحيات",
+   "title_ar": "إدارة هويات الدخول والصلاحيات",
    "objective_en": "To ensure secure and restricted logical access to OT/ICS assets in order to prevent unauthorized access and allow only authorized access for users.",
    "objective_ar": "تقييد الوصول المنطقي إلى أصول الأنظمة التشغيلية على المصرح لهم فقط."
   },
@@ -107,7 +107,7 @@
    "id": "2-3",
    "domain": "2",
    "title_en": "System and Processing Facilities Protection",
-   "title_ar": "حماية الأنظمة ومرافق المعالجة",
+   "title_ar": "حماية النظم ومرافق المعالجة",
    "objective_en": "To ensure the protection of OT/ICS systems and processing facilities, including workstations, servers and Safety Instrumented Systems, against cyber risks.",
    "objective_ar": "حماية الأنظمة التشغيلية ومرافق معالجتها من المخاطر السيبرانية، ومنها محطات العمل والخوادم وأنظمة السلامة."
   },
@@ -147,7 +147,7 @@
    "id": "2-8",
    "domain": "2",
    "title_en": "Backup and Recovery Management",
-   "title_ar": "إدارة النسخ الاحتياطي والاسترجاع",
+   "title_ar": "إدارة النسخ الاحتياطية",
    "objective_en": "To ensure the protection of the organization's data and information, including systems and software configurations, from cyber risks.",
    "objective_ar": "حماية بيانات الجهة وأنظمتها وإعداداتها من المخاطر السيبرانية بالنسخ الاحتياطي."
   },
@@ -171,7 +171,7 @@
    "id": "2-11",
    "domain": "2",
    "title_en": "Cybersecurity Event Logs and Monitoring Management",
-   "title_ar": "إدارة سجلات أحداث الأمن السيبراني ومراقبتها",
+   "title_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
    "objective_en": "To ensure timely collection, analysis, and monitoring of cybersecurity events for early detection of potential cyber-attacks.",
    "objective_ar": "جمع أحداث الأمن السيبراني وتحليلها ومراقبتها لاكتشاف الهجمات مبكرا."
   },
@@ -203,7 +203,7 @@
    "id": "4-1",
    "domain": "4",
    "title_en": "Third-Party Cybersecurity",
-   "title_ar": "الأمن السيبراني للأطراف الخارجية",
+   "title_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
    "objective_en": "To ensure the protection of organizational assets against cybersecurity risks related to third-parties, including manufacturers, vendors and suppliers of OT/ICS hardware, products and services.",
    "objective_ar": "حماية أصول الجهة من مخاطر الأمن السيبراني المتعلقة بالأطراف الخارجية."
   }

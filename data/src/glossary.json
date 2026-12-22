@@ -199,7 +199,7 @@
   {
    "id": "ci",
    "en": "Critical infrastructure",
-   "ar": "البنية التحتية الحيوية",
+   "ar": "البنية التحتية الحساسة",
    "def": {
     "en": "The facilities a country depends on. Protecting them is a national priority in the Kingdom of Saudi Arabia.",
     "ar": "المنشآت التي تعتمد عليها الدولة، وحمايتها أولوية وطنية في المملكة العربية السعودية."

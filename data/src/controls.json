@@ -26,7 +26,8 @@
       "level": "L35",
       "fr": "FR1",
       "otcc": [
-        "2-2-1"
+        "2-2-1",
+        "2-4-1"
       ],
       "cost": 10,
       "en": "Multifactor remote access through a jump host",

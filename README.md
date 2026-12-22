@@ -120,7 +120,7 @@ The plant is fictional and stands for no real facility. The attack paths carry n
 
 Dir' is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). If the Saudi authority revises its controls for operational technology, the defenses of the plant are mapped to them again first, and what the book says about plants is then checked against the result. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). Every defense in the plant is tied to its control in the Saudi document for operational technology, the one readers map in Exercise 14.2. If the document is revised, the plant and the exercise are revised with it. It adds:
 
 - The Saudi controls for operational technology, with every defense in the plant tied to the ones it answers (chapter 4, Laws, Regulations, and Standards)
 - An exercise in spending 70 points when all the defenses together cost 133 (chapter 5, Principles of Security Engineering and Risk)
@@ -143,7 +143,7 @@ The [About page](https://dir.3li.info/about/en/) shows where each of these lands
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-إذا عدلت الهيئة ضوابطها للأنظمة التشغيلية يعاد ربط دفاعات المحطة بها أولا، ثم يراجع عليها ما في الكتاب عن المصانع ومحطات الماء.
+كل دفاع في المحطة مربوط بضابطه في وثيقة الهيئة للأنظمة التشغيلية، فإذا عدلت الوثيقة عرف ما يتغير في المحطة وفي دراسة الحالة عن محطة التحلية في الكتاب.
 
 - تمرين على صرف ميزانية من 70 نقطة، وثمن الدفاعات كلها 133 (الفصل 3، إدارة المخاطر)
 - محطة تحلية كاملة يطبق عليها القارئ ما تعلمه، من مأخذ البحر إلى الماء الخارج إلى الشبكة (الفصل 12، أمن الأنظمة الصناعية وإنترنت الأشياء)

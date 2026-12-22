@@ -14,8 +14,8 @@
       "en": "Detect and report",
       "ar": "الكشف والإبلاغ",
       "desc": {
-        "en": "See the incident, record it and report a critical one to the National Cybersecurity Authority.",
-        "ar": "اكشف الحادثة وسجلها، وأبلغ الهيئة الوطنية للأمن السيبراني إن كانت حرجة."
+        "en": "See the incident, record it and report it to the National Cybersecurity Authority at once.",
+        "ar": "اكشف الحادثة وسجلها، وأبلغ بها الهيئة الوطنية للأمن السيبراني فورا."
       }
     },
     {

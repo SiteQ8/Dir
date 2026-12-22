@@ -39,9 +39,9 @@
      "en": "Cross into the plant network",
      "ar": "العبور إلى شبكة المحطة",
      "technique": {
-      "id": "T0866",
-      "en": "Exploitation of Remote Services",
-      "ar": "استغلال خدمات الوصول عن بعد"
+      "id": "T0886",
+      "en": "Remote Services",
+      "ar": "خدمات الوصول عن بعد"
      },
      "summary": {
       "en": "Nothing stands in the way, so the attacker crosses from the business network into the plant network.",
@@ -58,9 +58,9 @@
      "en": "Reach an operator console",
      "ar": "الوصول إلى شاشة المشغل",
      "technique": {
-      "id": "T0855",
-      "en": "Unauthorized Command Message",
-      "ar": "أمر تحكم غير مصرح به"
+      "id": "T0823",
+      "en": "Graphical User Interface",
+      "ar": "الواجهة الرسومية"
      },
      "summary": {
       "en": "The attacker gets to an operator console and prepares to send commands to the process.",
@@ -92,8 +92,8 @@
     }
    ],
    "lesson": {
-    "en": "A stolen login should never reach the process. If it does, a working safety system keeps the membranes from bursting.",
-    "ar": "لا يجوز أن يصل حساب مسروق إلى عمل المحطة، وإن وصل فنظام السلامة السليم يمنع انفجار الأغشية."
+    "en": "A stolen login should never reach the process. If it does, a working safety system spares the pumps and the membranes.",
+    "ar": "لا يجوز أن يصل حساب مسروق إلى عمل المحطة، وإن وصل فنظام السلامة السليم يحمي المضخات والأغشية من التلف."
    },
    "playbook": {
     "prepare": {
@@ -163,13 +163,13 @@
      "en": "Take the engineering workstation",
      "ar": "السيطرة على محطة العمل الهندسية",
      "technique": {
-      "id": "T0873",
-      "en": "Project File Infection",
-      "ar": "إصابة ملف المشروع"
+      "id": "T0867",
+      "en": "Lateral Tool Transfer",
+      "ar": "نقل الأدوات بين الأجهزة"
      },
      "summary": {
-      "en": "From there the attacker takes the engineering workstation, which programs the controllers.",
-      "ar": "ومن جهاز المهندس يسيطر على محطة العمل الهندسية التي تبرمج منها وحدات التحكم."
+      "en": "From there the attacker copies tools onto the engineering workstation, which programs the controllers, and takes it over.",
+      "ar": "ومن جهاز المهندس ينقل أدواته إلى محطة العمل الهندسية التي تبرمج منها وحدات التحكم، فيسيطر عليها."
      },
      "blocked_by": [
       "allowlist_ews",
@@ -182,9 +182,9 @@
      "en": "Reach the safety controller",
      "ar": "الوصول إلى وحدة السلامة",
      "technique": {
-      "id": "T0812",
-      "en": "Default Credentials",
-      "ar": "بيانات الدخول الافتراضية"
+      "id": "T1694.001",
+      "en": "Insecure Credentials: Default Credentials",
+      "ar": "بيانات دخول غير آمنة: بيانات الدخول الافتراضية"
      },
      "summary": {
       "en": "Nobody changed the default credentials of the safety controller, so the attacker connects to it.",
@@ -295,8 +295,8 @@
       "ar": "حسابات صحيحة"
      },
      "summary": {
-      "en": "With valid accounts the attacker gets onto the data historian, which sits between the plant and the control room.",
-      "ar": "يدخل المهاجم بحسابات صحيحة إلى خادم البيانات التاريخية، وموقعه بين المحطة وغرفة التحكم."
+      "en": "With valid accounts the attacker gets onto the data historian, which is connected to the plant network.",
+      "ar": "يدخل المهاجم بحسابات صحيحة إلى خادم البيانات التاريخية، وهو متصل بشبكة المحطة."
      },
      "blocked_by": [
       "allowlist_ews"
@@ -330,9 +330,9 @@
      "en": "Show a safe reading while over-dosing",
      "ar": "عرض قراءة سليمة مع زيادة الجرعة",
      "technique": {
-      "id": "T0856",
-      "en": "Spoof Reporting Message",
-      "ar": "تزييف رسائل القراءات"
+      "id": "T1692.002",
+      "en": "Unauthorized Message: Reporting Message",
+      "ar": "رسالة غير مصرح بها: رسالة القراءات"
      },
      "summary": {
       "en": "The control room sees a normal chlorine level while the real dose climbs toward an unsafe level in the product water.",
