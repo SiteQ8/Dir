@@ -33,12 +33,12 @@
    "ar": "وحدة التحكم المنطقية المبرمجة",
    "def": {
     "en": "A rugged controller that runs the logic behind the pumps and valves in the field.",
-    "ar": "حاسوب صناعي متين ينفذ البرنامج الذي يحرك المضخات والصمامات في الميدان."
+    "ar": "حاسوب صناعي متين ينفذ البرنامج الذي يحرك المضخات والصمامات في المحطة."
    }
   },
   {
    "id": "hmi",
-   "en": "Human machine interface",
+   "en": "Human-machine interface",
    "ar": "واجهة المشغل",
    "def": {
     "en": "The screen where an operator reads the process and sends commands.",

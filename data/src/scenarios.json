@@ -3,8 +3,8 @@
   {
    "id": "remote-hpp",
    "order": 1,
-   "en": "Remote access to the high-pressure pumps",
-   "ar": "الوصول عن بعد إلى مضخات الضغط العالي",
+   "en": "Remote access to the pumps",
+   "ar": "الوصول عن بعد إلى المضخات",
    "inspiration": {
     "en": "Modeled on intrusions that began with stolen remote access to an operator's network.",
     "ar": "مأخوذ عن اختراقات بدأت بسرقة حساب للوصول عن بعد إلى شبكة منشأة."
@@ -44,8 +44,8 @@
       "ar": "خدمات الوصول عن بعد"
      },
      "summary": {
-      "en": "Nothing stands in the way, so the attacker crosses from the business network into the plant network.",
-      "ar": "لا حاجز في الطريق، فيعبر المهاجم من شبكة المكاتب إلى شبكة المحطة."
+      "en": "Nothing stands in the way, so the attacker crosses from the enterprise network into the plant network.",
+      "ar": "لا حاجز في الطريق، فيعبر المهاجم من شبكة المؤسسة إلى شبكة المحطة."
      },
      "blocked_by": [
       "idmz",
@@ -118,11 +118,11 @@
     },
     "recover": {
      "en": "Have a verified operator put the setpoint back to normal, then restart the pumps from a safe state.",
-     "ar": "ليعد مشغل موثوق القيمة إلى وضعها الطبيعي، ثم شغل المضخات من حالة آمنة."
+     "ar": "كلف مشغلا موثوقا بإعادة القيمة إلى وضعها الطبيعي، ثم شغل المضخات من حالة آمنة."
     },
     "postincident": {
-     "en": "Require multifactor authentication for remote access, and put a boundary between the business and plant networks.",
-     "ar": "اجعل المصادقة متعددة العوامل شرطا للوصول عن بعد، وضع حاجزا بين شبكة المكاتب وشبكة المحطة."
+     "en": "Require multifactor authentication for remote access, and put a boundary between the enterprise and plant networks.",
+     "ar": "اجعل المصادقة متعددة العوامل شرطا للوصول عن بعد، وضع حاجزا بين شبكة المؤسسة وشبكة المحطة."
     }
    }
   },
@@ -292,11 +292,11 @@
      "technique": {
       "id": "T0859",
       "en": "Valid Accounts",
-      "ar": "حسابات صحيحة"
+      "ar": "حسابات صالحة"
      },
      "summary": {
       "en": "With valid accounts the attacker gets onto the data historian, which is connected to the plant network.",
-      "ar": "يدخل المهاجم بحسابات صحيحة إلى خادم البيانات التاريخية، وهو متصل بشبكة المحطة."
+      "ar": "يدخل المهاجم بحسابات صالحة إلى خادم البيانات التاريخية، وهو متصل بشبكة المحطة."
      },
      "blocked_by": [
       "allowlist_ews"
@@ -395,16 +395,16 @@
    "steps": [
     {
      "id": "s4_phish",
-     "en": "Phishing into the business network",
-     "ar": "رسالة تصيد إلى شبكة المكاتب",
+     "en": "Phishing into the enterprise network",
+     "ar": "رسالة تصيد إلى شبكة المؤسسة",
      "technique": {
       "id": "T0865",
       "en": "Spearphishing Attachment",
       "ar": "مرفق في رسالة تصيد موجهة"
      },
      "summary": {
-      "en": "A phishing attachment gives the attacker a foothold on the business network.",
-      "ar": "يدخل المهاجم إلى شبكة المكاتب بمرفق في رسالة تصيد."
+      "en": "A phishing attachment gives the attacker a foothold on the enterprise network.",
+      "ar": "يدخل المهاجم إلى شبكة المؤسسة بمرفق في رسالة تصيد."
      },
      "blocked_by": [
       "email_filter"
@@ -460,8 +460,8 @@
    },
    "playbook": {
     "prepare": {
-     "en": "Separate the business and plant networks, and keep tested offline backups of the operations hosts.",
-     "ar": "افصل شبكة المكاتب عن شبكة المحطة، واحتفظ لخوادم التشغيل بنسخ احتياطية مجربة ومفصولة عن الشبكة."
+     "en": "Separate the enterprise and plant networks, and keep tested offline backups of the operations hosts.",
+     "ar": "افصل شبكة المؤسسة عن شبكة المحطة، واحتفظ لخوادم التشغيل بنسخ احتياطية مجربة ومفصولة عن الشبكة."
     },
     "detect": {
      "en": "Treat spreading encryption as a critical incident. Record how far it reached and report it to the National Cybersecurity Authority.",
@@ -469,11 +469,11 @@
     },
     "assess": {
      "en": "Judge how far the encryption reached, and whether the plant can keep running on local control.",
-     "ar": "قدر إلى أين وصل التشفير، وهل تستطيع المحطة أن تستمر بالتحكم المحلي."
+     "ar": "حدد إلى أين وصل التشفير، وهل تستطيع المحطة أن تستمر بالتحكم المحلي."
     },
     "contain": {
-     "en": "Cut the link between the business and plant networks, and keep the process on safe local control.",
-     "ar": "اقطع الوصلة بين شبكة المكاتب وشبكة المحطة، وأبق العملية على تحكم محلي آمن."
+     "en": "Cut the link between the enterprise and plant networks, and keep the process on safe local control.",
+     "ar": "اقطع الوصلة بين شبكة المؤسسة وشبكة المحطة، وأبق العملية على تحكم محلي آمن."
     },
     "eradicate": {
      "en": "Remove the ransomware from every affected host, and confirm that the operations network is clean.",

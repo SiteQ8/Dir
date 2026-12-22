@@ -24,8 +24,8 @@
     "ar": "الدفاعات"
   },
   "tab.architecture": {
-    "en": "Architecture",
-    "ar": "المعمارية"
+    "en": "Network",
+    "ar": "الشبكة"
   },
   "tab.glossary": {
     "en": "Glossary",
@@ -50,10 +50,6 @@
   "mini.setDefenses": {
     "en": "No defenses chosen yet",
     "ar": "لم تختر دفاعات بعد"
-  },
-  "mini.release": {
-    "en": "The safety system can still be defeated.",
-    "ar": "ما زال تعطيل نظام السلامة ممكنا."
   },
   "range.title": {
     "en": "The plant",
@@ -347,9 +343,17 @@
     "en": "Choose all",
     "ar": "اختيار الكل"
   },
+  "def.none": {
+    "en": "No defenses chosen yet, so every attack reaches the plant.",
+    "ar": "لم تختر دفاعات بعد، فتصل الهجمات كلها إلى المحطة."
+  },
   "def.summary": {
-    "en": "With these, {n} of {total} attacks stop before they touch the process.",
-    "ar": "بهذه الدفاعات تتوقف {n} من {total} هجمات قبل أن تمس عمل المحطة."
+    "en": "These stop {n} of {total} attacks before they touch the process.",
+    "ar": "توقف هذه الدفاعات {n} من {total} هجمات قبل أن تمس عمل المحطة."
+  },
+  "def.summaryRelease": {
+    "en": "These stop {n} of {total} attacks before they touch the process, but the safety system can still be defeated.",
+    "ar": "توقف هذه الدفاعات {n} من {total} هجمات قبل أن تمس عمل المحطة، لكن تعطيل نظام السلامة ما زال ممكنا."
   },
   "def.affordHint": {
     "en": "More than what is left of the budget.",
@@ -361,7 +365,7 @@
   },
   "arch.intro": {
     "en": "The network is drawn in levels, from the offices down to the field. Every defense sits at one of them and answers at least one of the NCA controls.",
-    "ar": "الشبكة مرسومة في مستويات، من المكاتب نزولا إلى الأجهزة في الميدان، ولكل دفاع مستوى يقع فيه، ويقابله ضابط واحد على الأقل من ضوابط الهيئة."
+    "ar": "الشبكة مرسومة في مستويات، من المكاتب نزولا إلى الأجهزة الميدانية، ولكل دفاع مستوى يقع فيه، ويقابله ضابط واحد على الأقل من ضوابط الهيئة."
   },
   "arch.level": {
     "en": "Level {n}",
@@ -425,7 +429,7 @@
   },
   "about.what": {
     "en": "Dir' is a cyber range for a fictional seawater desalination plant in Saudi Arabia. People who look after industrial control systems can practice on it without touching a real plant.",
-    "ar": "درع ميدان سيبراني لمحطة تحلية افتراضية في السعودية، يتدرب عليه من يحمي أنظمة التحكم الصناعية من غير أن يمس محطة حقيقية."
+    "ar": "درع ميدان سيبراني لمحطة تحلية افتراضية في السعودية، يتدرب فيه من يحمي أنظمة التحكم الصناعية من غير أن يمس محطة حقيقية."
   },
   "about.howTitle": {
     "en": "How it works",
@@ -505,7 +509,7 @@
   },
   "popup.body1": {
     "en": "Dir' is independent work by Ali AlEnezi. The plant is fictional and has nothing to do with any real facility or company, and the range does not represent the National Cybersecurity Authority.",
-    "ar": "درع عمل مستقل لعلي العنزي، والمحطة فيه افتراضية لا صلة لها بأي منشأة أو شركة حقيقية، ولا يمثل الهيئة الوطنية للأمن السيبراني."
+    "ar": "درع عمل مستقل لعلي العنزي، والمحطة فيه افتراضية لا صلة لها بأي منشأة أو شركة حقيقية، والميدان لا يمثل الهيئة الوطنية للأمن السيبراني."
   },
   "popup.body2": {
     "en": "Use it to learn how a plant is defended, never to operate a live system or interfere with one.",

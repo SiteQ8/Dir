@@ -19,7 +19,7 @@ Open it at **https://dir.3li.info**
 
 ## What it holds
 
-- **The plant.** Six units from the seawater intake to the product water, with two readings each. Every reading has a safe band, a warning level and a trip point.
+- **The plant.** Six units from the seawater intake to the product water. Each shows one reading on the page, with its safe band, warning level and trip point, and the data holds a second.
 - **Fifteen defenses.** Each has a cost, a place in the network, the IEC 62443 requirement it belongs to and the controls of the National Cybersecurity Authority (NCA) it answers. The budget is 70 points and all of them together cost 133, so something is always left out.
 - **Four attacks**, in fifteen steps, each step tied to its technique in MITRE ATT&CK for ICS.
 - **A response playbook** for each attack, in seven phases, with the point at which it is reported to the NCA.
@@ -28,7 +28,7 @@ Open it at **https://dir.3li.info**
 
 | Attack | What it goes for | How it ends with no defenses |
 | --- | --- | --- |
-| Remote access to the high-pressure pumps | The discharge pressure | The safety system stops the plant |
+| Remote access to the pumps | The discharge pressure | The safety system stops the plant |
 | Targeting the safety system | The safety controller, then the pressure | The pumps and membranes are damaged |
 | A faked chlorine reading | The chlorine dose | The safety system stops the plant |
 | Ransomware across operations | The operations hosts | The control room goes blind |

@@ -56,11 +56,10 @@
         "ar": "توقف كل ما يأتي من شبكة المؤسسة عند وسيط، فلا يصل شيء إلى شبكة المحطة مباشرة."
       },
       "blocks": [
-        "s1_pivot"
-      ],
-      "detects": [
+        "s1_pivot",
         "s4_spread"
-      ]
+      ],
+      "detects": []
     },
     {
       "id": "segmentation",
@@ -210,7 +209,7 @@
         "2-3-1"
       ],
       "cost": 9,
-      "en": "Reading integrity and sensor cross check",
+      "en": "Reading integrity and sensor cross-check",
       "ar": "مطابقة القراءات بين المستشعرات",
       "desc": {
         "en": "Compares readings with independent sensors, so a faked value on the screen is caught.",
@@ -240,7 +239,9 @@
       "detects": [
         "s1_manip",
         "s2_reprogram",
+        "s2_pressure",
         "s3_mitm",
+        "s4_spread",
         "s4_encrypt"
       ]
     },
