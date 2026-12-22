@@ -45,3 +45,10 @@ test('every UI entry has non-empty English and Arabic', () => {
   }
   assert.deepEqual(bad, [], `incomplete UI entries: ${bad.join(', ')}`);
 });
+
+test('the state of the plant colours its own line and leaves the units that are well alone', () => {
+  const css = read('docs/assets/styles.css');
+  for (const s of ['normal', 'warning', 'trip', 'release', 'disruption']) {
+    assert.doesNotMatch(css, new RegExp(`(^|[},]\\s*)\\.${s}\\s*[,{]`, 'm'), `.${s} by itself would colour the whole plant`);
+  }
+});
