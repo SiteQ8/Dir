@@ -5,15 +5,15 @@
       "order": 1,
       "level": "L1",
       "en": "Seawater intake",
-      "ar": "سحب مياه البحر",
+      "ar": "مأخذ مياه البحر",
       "desc": {
-        "en": "Screened seawater is drawn from the Gulf and its quality is measured before treatment begins.",
-        "ar": "تُسحب مياه البحر المصفّاة من الخليج وتُقاس جودتها قبل أن تبدأ المعالجة."
+        "en": "Screened seawater is drawn from the Arabian Gulf, and its quality is measured before treatment begins.",
+        "ar": "تسحب مياه البحر من الخليج العربي بعد تصفيتها، وتقاس جودتها قبل أن تبدأ المعالجة."
       },
       "vars": [
         {
           "key": "seawater_turbidity",
-          "en": "Seawater turbidity",
+          "en": "Turbidity",
           "ar": "عكارة مياه البحر",
           "unit": "NTU",
           "normal": 6,
@@ -25,8 +25,8 @@
         {
           "key": "intake_flow",
           "en": "Intake flow",
-          "ar": "تدفق السحب",
-          "unit": "m3/h",
+          "ar": "معدل السحب",
+          "unit": "m³/h",
           "normal": 9500,
           "min": 6000,
           "warn": 11500,
@@ -36,7 +36,7 @@
       ],
       "short": {
         "en": "Intake",
-        "ar": "السحب"
+        "ar": "المأخذ"
       },
       "display": "seawater_turbidity"
     },
@@ -47,14 +47,14 @@
       "en": "Pretreatment",
       "ar": "المعالجة الأولية",
       "desc": {
-        "en": "Coagulation and filtration remove particles so the water reaching the membranes stays clean.",
-        "ar": "تزيل عمليتا التخثير والترشيح العوالق حتى يبقى الماء الواصل إلى الأغشية نظيفًا."
+        "en": "Coagulation and filtration take out the particles, so the water that reaches the membranes is clean.",
+        "ar": "يزيل التخثير والترشيح العوالق، فيصل الماء إلى الأغشية نظيفا."
       },
       "vars": [
         {
           "key": "sdi",
           "en": "Silt density index",
-          "ar": "دليل كثافة الطمي",
+          "ar": "مؤشر كثافة الطمي",
           "unit": "SDI",
           "normal": 2.5,
           "min": 0,
@@ -64,8 +64,8 @@
         },
         {
           "key": "filter_dp",
-          "en": "Filter differential pressure",
-          "ar": "فرق ضغط المرشح",
+          "en": "Pressure drop across the filters",
+          "ar": "فرق الضغط على المرشحات",
           "unit": "bar",
           "normal": 0.4,
           "min": 0,
@@ -76,7 +76,7 @@
       ],
       "short": {
         "en": "Pretreatment",
-        "ar": "الأولية"
+        "ar": "معالجة أولية"
       },
       "display": "sdi"
     },
@@ -87,14 +87,14 @@
       "en": "High-pressure pumps",
       "ar": "مضخات الضغط العالي",
       "desc": {
-        "en": "High-pressure pumps and energy recovery raise the feed to the pressure the membranes need and this is the most sensitive point in the plant.",
-        "ar": "ترفع مضخات الضغط العالي واسترجاع الطاقة ضغط التغذية إلى ما تتطلبه الأغشية وهذه أكثر النقاط حساسية في المحطة."
+        "en": "High-pressure pumps, with energy recovery, raise the feed to the pressure the membranes need. This is the most sensitive point in the plant.",
+        "ar": "ترفع مضخات الضغط العالي، ومعها أجهزة استرجاع الطاقة، ضغط الماء إلى ما تحتاج إليه الأغشية، وهذه أكثر نقطة حساسية في المحطة."
       },
       "vars": [
         {
           "key": "hp_pressure",
-          "en": "High-pressure discharge",
-          "ar": "ضغط الطرد العالي",
+          "en": "Discharge pressure",
+          "ar": "ضغط الطرد",
           "unit": "bar",
           "normal": 62,
           "min": 45,
@@ -128,15 +128,15 @@
       "en": "Reverse osmosis",
       "ar": "التناضح العكسي",
       "desc": {
-        "en": "Membrane trains push the water through fine membranes that hold back the salt and let fresh water pass.",
-        "ar": "تدفع صفوف الأغشية الماء عبر أغشية دقيقة تحجز الملح وتسمح بمرور الماء العذب."
+        "en": "Banks of fine membranes hold back the salt and let the fresh water through.",
+        "ar": "يدفع الماء في صفوف من الأغشية الدقيقة، فتحجز الملح وتمرر الماء العذب."
       },
       "vars": [
         {
           "key": "permeate_conductivity",
           "en": "Permeate conductivity",
-          "ar": "موصلية الماء المنتَج",
-          "unit": "uS/cm",
+          "ar": "موصلية الماء الناتج",
+          "unit": "µS/cm",
           "normal": 320,
           "min": 0,
           "warn": 600,
@@ -145,8 +145,8 @@
         },
         {
           "key": "membrane_dp",
-          "en": "Membrane differential pressure",
-          "ar": "فرق ضغط الأغشية",
+          "en": "Pressure drop across the membranes",
+          "ar": "فرق الضغط على الأغشية",
           "unit": "bar",
           "normal": 1.6,
           "min": 0,
@@ -156,8 +156,8 @@
         }
       ],
       "short": {
-        "en": "Osmosis",
-        "ar": "التناضح"
+        "en": "Reverse osmosis",
+        "ar": "تناضح عكسي"
       },
       "display": "permeate_conductivity",
       "critical": true
@@ -169,13 +169,13 @@
       "en": "Post-treatment",
       "ar": "المعالجة النهائية",
       "desc": {
-        "en": "Remineralization and chlorination make the water fit to drink and the chlorine dose must stay within a safe band.",
-        "ar": "تعيد المعالجة النهائية المعادن وتضيف الكلور ليصبح الماء صالحًا للشرب ويجب أن تبقى جرعة الكلور ضمن نطاق آمن."
+        "en": "Minerals are put back and chlorine is added, so the water is fit to drink. The chlorine dose has to stay within a safe band.",
+        "ar": "تعاد المعادن إلى الماء ويضاف إليه الكلور ليصلح للشرب، ويجب أن تبقى جرعة الكلور في نطاقها الآمن."
       },
       "vars": [
         {
           "key": "cl2_residual",
-          "en": "Chlorine residual",
+          "en": "Residual chlorine",
           "ar": "الكلور المتبقي",
           "unit": "mg/L",
           "normal": 0.6,
@@ -186,8 +186,8 @@
         },
         {
           "key": "product_ph",
-          "en": "Product pH",
-          "ar": "حموضة الماء المنتَج",
+          "en": "pH of the product water",
+          "ar": "حموضة الماء المنتج",
           "unit": "pH",
           "normal": 7.6,
           "min": 6.5,
@@ -198,7 +198,7 @@
       ],
       "short": {
         "en": "Post-treatment",
-        "ar": "النهائية"
+        "ar": "معالجة نهائية"
       },
       "display": "cl2_residual"
     },
@@ -207,10 +207,10 @@
       "order": 6,
       "level": "L1",
       "en": "Product water",
-      "ar": "الماء المنتَج",
+      "ar": "الماء المنتج",
       "desc": {
-        "en": "Treated water is stored and sent to the network while the leftover brine is returned to the sea within limits.",
-        "ar": "يُخزّن الماء المعالج ويُرسل إلى الشبكة بينما تُعاد المياه المالحة المتبقية إلى البحر ضمن الحدود."
+        "en": "Treated water is stored and sent to the network, and the brine that is left goes back to the sea within limits.",
+        "ar": "يخزن الماء المعالج ثم يرسل إلى الشبكة، ويعاد الماء المالح المتبقي إلى البحر ضمن الحدود المسموح بها."
       },
       "vars": [
         {
@@ -227,7 +227,7 @@
         {
           "key": "brine_salinity",
           "en": "Brine salinity",
-          "ar": "ملوحة المياه المرتجعة",
+          "ar": "ملوحة الماء المرتجع",
           "unit": "g/L",
           "normal": 68,
           "min": 45,
@@ -237,15 +237,15 @@
         }
       ],
       "short": {
-        "en": "Product",
-        "ar": "المنتَج"
+        "en": "Product water",
+        "ar": "الماء المنتج"
       },
       "display": "reservoir_level"
     }
   ],
   "sis": {
     "en": "Safety instrumented system",
-    "ar": "نظام السلامة المزود بالأجهزة",
+    "ar": "نظام السلامة الآلي",
     "abbr": "SIS",
     "esd_en": "Emergency shutdown",
     "esd_ar": "الإيقاف الطارئ",
@@ -254,8 +254,8 @@
       "cl2_residual"
     ],
     "desc": {
-      "en": "The safety system watches the high-pressure discharge and the chlorine residual, and on a high reading it trips an emergency shutdown that stops the high-pressure pumps, isolates the dosing and diverts off-spec water to waste so it never reaches the network.",
-      "ar": "يراقب نظام السلامة ضغط الطرد العالي والكلور المتبقي وعند ارتفاع القراءة يشغّل إيقافًا طارئًا يوقف مضخات الضغط العالي ويعزل الجرعات ويحوّل الماء المخالف للمواصفة إلى الصرف حتى لا يصل إلى الشبكة."
+      "en": "The safety system watches the discharge pressure of the pumps and the residual chlorine. On a high reading it shuts the plant down: the high-pressure pumps stop, dosing is isolated and off-spec water goes to waste, so none of it reaches the network.",
+      "ar": "يراقب نظام السلامة ضغط الطرد في المضخات والكلور المتبقي، وإذا ارتفعت القراءة أوقف المحطة إيقافا طارئا، فتتوقف مضخات الضغط العالي وتعزل الجرعات ويحول الماء المخالف للمواصفة إلى الصرف، ولا يصل شيء منه إلى الشبكة."
     }
   }
 }

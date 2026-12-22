@@ -1,7 +1,6 @@
 #!/usr/bin/env node
-// Dir' MCP server. A lean read only stdio JSON-RPC server that lets an AI assistant teach from the
-// same desalination plant, controls, attack paths, incident playbooks and OTCC mapping the site
-// uses. No dependencies.
+// The MCP server of Dir'. It answers over stdio from the same data and engine as the site, changes
+// nothing and needs no packages.
 import { readFileSync } from 'node:fs';
 import {
   planScenario, posture, summarize, searchGlossary, validateEnabled, index,
@@ -61,12 +60,12 @@ const tools = [
   },
   {
     name: 'list_controls',
-    description: 'The defensive controls with their Purdue level, IEC 62443 requirement, the OTCC controls they satisfy, cost and what they block or detect.',
+    description: 'The defensive controls with their Purdue level, IEC 62443 requirement, the OTCC controls they satisfy, cost and what they block, detect or restore.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false },
     run() {
       return {
         budget: bundle.controls.budget,
-        controls: bundle.controls.controls.map((c) => ({ id: c.id, name: bi(c), desc: bi(c.desc), level: c.level, fr: c.fr, otcc: c.otcc || [], cost: c.cost, blocks: c.blocks, detects: c.detects })),
+        controls: bundle.controls.controls.map((c) => ({ id: c.id, name: bi(c), desc: bi(c.desc), level: c.level, fr: c.fr, otcc: c.otcc || [], cost: c.cost, blocks: c.blocks, detects: c.detects, recovers: c.recovers || [] })),
       };
     },
   },
@@ -85,7 +84,7 @@ const tools = [
   },
   {
     name: 'list_scenarios',
-    description: 'The attack and defense scenarios with a short summary of each kill chain.',
+    description: 'The four attacks with a short summary of each kill chain.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false },
     run() {
       return {
@@ -145,7 +144,7 @@ const tools = [
   },
   {
     name: 'sources',
-    description: 'The authoritative sources behind the range from NCA, NIST, IEC and MITRE.',
+    description: 'The sources behind the range from NCA, NIST, IEC and MITRE.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false },
     run() {
       return { sources: bundle.sources.sources.map((s) => ({ id: s.id, title: bi(s), url: s.url, use: bi(s.use) })), note: bundle.sources.note };

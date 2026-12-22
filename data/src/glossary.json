@@ -5,8 +5,8 @@
    "en": "Operational technology",
    "ar": "التقنيات التشغيلية",
    "def": {
-    "en": "The hardware and software that runs a physical process such as a desalination plant.",
-    "ar": "الأجهزة والبرمجيات التي تشغّل عملية مادية مثل محطة تحلية."
+    "en": "The hardware and software that run a physical process, such as a desalination plant.",
+    "ar": "الأجهزة والبرمجيات التي تدير عملية فيزيائية، مثل محطة تحلية."
    }
   },
   {
@@ -14,44 +14,44 @@
    "en": "Industrial control system",
    "ar": "نظام التحكم الصناعي",
    "def": {
-    "en": "The controllers, sensors and consoles that measure and drive an industrial process.",
-    "ar": "أجهزة التحكم والمجسات والشاشات التي تقيس العملية الصناعية وتحركها."
+    "en": "The controllers, sensors and consoles that measure an industrial process and drive it.",
+    "ar": "وحدات التحكم والمستشعرات والشاشات التي تقيس العملية الصناعية وتحركها."
    }
   },
   {
    "id": "scada",
    "en": "Supervisory control and data acquisition",
-   "ar": "الإشراف والتحكم وجمع البيانات",
+   "ar": "نظام الإشراف والتحكم",
    "def": {
-    "en": "The layer that gives operators a live view of the plant and lets them supervise it.",
-    "ar": "الطبقة التي تمنح المشغّلين رؤية حية للمحطة وتتيح لهم الإشراف عليها."
+    "en": "The layer through which operators see the plant at work and supervise it.",
+    "ar": "الطبقة التي يرى منها المشغلون المحطة وهي تعمل ويشرفون عليها."
    }
   },
   {
    "id": "plc",
    "en": "Programmable logic controller",
-   "ar": "متحكم منطقي قابل للبرمجة",
+   "ar": "وحدة التحكم المنطقية المبرمجة",
    "def": {
-    "en": "A rugged controller that runs the logic driving pumps and valves in the field.",
-    "ar": "متحكم متين يشغّل المنطق الذي يحرك المضخات والصمامات في الميدان."
+    "en": "A rugged controller that runs the logic behind the pumps and valves in the field.",
+    "ar": "حاسوب صناعي متين ينفذ البرنامج الذي يحرك المضخات والصمامات في الميدان."
    }
   },
   {
    "id": "hmi",
    "en": "Human machine interface",
-   "ar": "واجهة الإنسان والآلة",
+   "ar": "واجهة المشغل",
    "def": {
-    "en": "The screen through which an operator reads the process and sends commands.",
-    "ar": "الشاشة التي يقرأ المشغّل من خلالها العملية ويرسل الأوامر."
+    "en": "The screen where an operator reads the process and sends commands.",
+    "ar": "الشاشة التي يقرأ منها المشغل العملية ويرسل الأوامر."
    }
   },
   {
    "id": "sis",
    "en": "Safety instrumented system",
-   "ar": "نظام السلامة المزود بالأجهزة",
+   "ar": "نظام السلامة الآلي",
    "def": {
     "en": "An independent system that brings the process to a safe state when a dangerous reading appears.",
-    "ar": "نظام مستقل ينقل العملية إلى حالة آمنة عند ظهور قراءة خطرة."
+    "ar": "نظام مستقل ينقل العملية إلى حالة آمنة حين تظهر قراءة خطرة."
    },
    "ref": "iec62443"
   },
@@ -60,8 +60,8 @@
    "en": "Emergency shutdown",
    "ar": "الإيقاف الطارئ",
    "def": {
-    "en": "The action that stops the pumps and isolates dosing to protect people and the plant.",
-    "ar": "الإجراء الذي يوقف المضخات ويعزل الجرعات لحماية الأشخاص والمحطة."
+    "en": "Stopping the pumps and isolating the dosing to protect people and the plant.",
+    "ar": "إيقاف المضخات وعزل الجرعات لحماية الناس والمحطة."
    }
   },
   {
@@ -69,28 +69,28 @@
    "en": "Purdue model",
    "ar": "نموذج بيردو",
    "def": {
-    "en": "A way of drawing a plant network in levels from field devices up to the enterprise.",
-    "ar": "طريقة لرسم شبكة المحطة في مستويات من الأجهزة الميدانية حتى المؤسسة."
+    "en": "A way of drawing a plant network in levels, from the field devices up to the enterprise.",
+    "ar": "طريقة لرسم شبكة المحطة في مستويات، من الأجهزة الميدانية إلى شبكة المؤسسة."
    },
    "ref": "nist82"
   },
   {
    "id": "idmz",
    "en": "Industrial demilitarized zone",
-   "ar": "المنطقة الصناعية منزوعة السلاح",
+   "ar": "المنطقة المحايدة الصناعية",
    "def": {
-    "en": "A buffer network where traffic between the enterprise and the plant must stop and be checked.",
-    "ar": "شبكة عازلة يجب أن تتوقف عندها الحركة بين المؤسسة والمحطة وأن تُفحص."
+    "en": "A buffer network where traffic between the enterprise and the plant stops and is checked.",
+    "ar": "شبكة فاصلة يتوقف عندها كل ما يمر بين شبكة المؤسسة والمحطة ويفحص."
    },
    "ref": "nist82"
   },
   {
    "id": "historian",
    "en": "Data historian",
-   "ar": "مؤرّخ البيانات",
+   "ar": "خادم البيانات التاريخية",
    "def": {
-    "en": "A server that stores the history of plant readings and is often abused as a pivot.",
-    "ar": "خادم يحفظ سجل قراءات المحطة وكثيرًا ما يُساء استخدامه للعبور."
+    "en": "A server that keeps the history of plant readings. Attackers often use it to cross from one network to the other.",
+    "ar": "خادم يحفظ سجل قراءات المحطة، وكثيرا ما يعبر منه المهاجمون من شبكة إلى أخرى."
    }
   },
   {
@@ -98,8 +98,8 @@
    "en": "Engineering workstation",
    "ar": "محطة العمل الهندسية",
    "def": {
-    "en": "The trusted machine that programs the controllers, which makes it a prized target.",
-    "ar": "الجهاز الموثوق الذي يبرمج أجهزة التحكم مما يجعله هدفًا ثمينًا."
+    "en": "The trusted machine the controllers are programmed from, which is why attackers want it.",
+    "ar": "الجهاز الموثوق الذي تبرمج منه وحدات التحكم، ولذلك يستهدفه المهاجمون."
    }
   },
   {
@@ -107,8 +107,8 @@
    "en": "IEC 62443",
    "ar": "معيار IEC 62443",
    "def": {
-    "en": "The international standard for securing industrial automation and control systems.",
-    "ar": "المعيار الدولي لتأمين أنظمة الأتمتة والتحكم الصناعية."
+    "en": "The international standard for the security of industrial automation and control systems.",
+    "ar": "المعيار الدولي لأمن أنظمة الأتمتة والتحكم الصناعية."
    },
    "ref": "iec62443"
   },
@@ -117,8 +117,8 @@
    "en": "Zones and conduits",
    "ar": "المناطق والقنوات",
    "def": {
-    "en": "Grouping assets by trust into zones and controlling the conduits that carry traffic between them.",
-    "ar": "تجميع الأصول حسب الثقة في مناطق وضبط القنوات التي تنقل الحركة بينها."
+    "en": "Grouping assets by trust into zones, and controlling the conduits that carry traffic between them.",
+    "ar": "جمع الأصول في مناطق بحسب الثقة، وضبط القنوات التي تمر الحركة منها بين المناطق."
    },
    "ref": "iec62443"
   },
@@ -127,8 +127,8 @@
    "en": "MITRE ATT&CK for ICS",
    "ar": "إطار MITRE ATT&CK للأنظمة الصناعية",
    "def": {
-    "en": "A public catalogue of the techniques attackers use against industrial control systems.",
-    "ar": "فهرس علني للأساليب التي يستخدمها المهاجمون ضد أنظمة التحكم الصناعية."
+    "en": "A public catalog of the techniques attackers use against industrial control systems.",
+    "ar": "فهرس منشور للتقنيات التي يستخدمها المهاجمون على أنظمة التحكم الصناعية."
    },
    "ref": "attackics"
   },
@@ -137,8 +137,8 @@
    "en": "Seawater reverse osmosis",
    "ar": "تحلية مياه البحر بالتناضح العكسي",
    "def": {
-    "en": "Pushing seawater through fine membranes under high pressure so the salt is held back and fresh water passes.",
-    "ar": "دفع مياه البحر عبر أغشية دقيقة تحت ضغط عالٍ حتى يُحجز الملح ويمر الماء العذب."
+    "en": "Pushing seawater through fine membranes under high pressure, which hold back the salt and pass the fresh water.",
+    "ar": "دفع مياه البحر في أغشية دقيقة تحت ضغط عال، فتحجز الملح وتمرر الماء العذب."
    }
   },
   {
@@ -147,7 +147,7 @@
    "ar": "غشاء التناضح العكسي",
    "def": {
     "en": "The fine membrane that holds back the salt and lets fresh water through.",
-    "ar": "الغشاء الدقيق الذي يحجز الملح ويسمح بمرور الماء العذب."
+    "ar": "الغشاء الدقيق الذي يحجز الملح ويمرر الماء العذب."
    }
   },
   {
@@ -155,17 +155,17 @@
    "en": "High-pressure pump",
    "ar": "مضخة الضغط العالي",
    "def": {
-    "en": "The pump that raises the feed to the pressure the membranes need and is the plant's most sensitive point.",
-    "ar": "المضخة التي ترفع ضغط التغذية إلى ما تتطلبه الأغشية وهي أكثر نقاط المحطة حساسية."
+    "en": "The pump that raises the feed to the pressure the membranes need. It is the most sensitive point in the plant.",
+    "ar": "المضخة التي ترفع ضغط الماء إلى ما تحتاج إليه الأغشية، وهي أكثر نقطة حساسية في المحطة."
    }
   },
   {
    "id": "brine",
    "en": "Brine",
-   "ar": "المياه المالحة المرتجعة",
+   "ar": "الماء المالح المرتجع",
    "def": {
-    "en": "The concentrated salt water left after the fresh water is separated, returned to the sea within limits.",
-    "ar": "الماء المالح المركّز المتبقي بعد فصل الماء العذب ويُعاد إلى البحر ضمن الحدود."
+    "en": "The concentrated salt water that is left after the fresh water is taken out. It goes back to the sea within limits.",
+    "ar": "الماء شديد الملوحة الذي يبقى بعد فصل الماء العذب، ويعاد إلى البحر ضمن الحدود المسموح بها."
    }
   },
   {
@@ -173,17 +173,17 @@
    "en": "Chlorination",
    "ar": "الكلورة",
    "def": {
-    "en": "Adding chlorine to disinfect the water and make it safe to drink within a controlled dose.",
-    "ar": "إضافة الكلور لتطهير الماء وجعله صالحًا للشرب ضمن جرعة مضبوطة."
+    "en": "Adding a controlled dose of chlorine to disinfect the water and make it safe to drink.",
+    "ar": "إضافة جرعة مضبوطة من الكلور لتطهير الماء وجعله صالحا للشرب."
    }
   },
   {
    "id": "fdi",
    "en": "False data injection",
-   "ar": "حقن البيانات الزائفة",
+   "ar": "تمرير البيانات الزائفة",
    "def": {
-    "en": "Feeding fake readings to the board so operators act on a false picture of the plant.",
-    "ar": "تغذية الشاشة بقراءات مزيفة حتى يتصرف المشغّلون وفق صورة كاذبة للمحطة."
+    "en": "Feeding fake readings to the control room, so operators act on a false picture of the plant.",
+    "ar": "إيصال قراءات مزيفة إلى غرفة التحكم، فيتصرف المشغلون على صورة غير صحيحة للمحطة."
    }
   },
   {
@@ -191,8 +191,8 @@
    "en": "Defense in depth",
    "ar": "الدفاع في العمق",
    "def": {
-    "en": "Layering controls so that if one fails another still protects the process.",
-    "ar": "ترتيب الضوابط في طبقات حتى إذا سقطت واحدة بقيت أخرى تحمي العملية."
+    "en": "Layering controls, so that when one fails another still protects the process.",
+    "ar": "وضع الضوابط في طبقات، فإذا سقطت واحدة بقيت أخرى تحمي العملية."
    },
    "ref": "nist82"
   },
@@ -201,8 +201,8 @@
    "en": "Critical infrastructure",
    "ar": "البنية التحتية الحيوية",
    "def": {
-    "en": "The facilities a country depends on, whose protection is a national priority in the Kingdom of Saudi Arabia.",
-    "ar": "المنشآت التي تعتمد عليها الدولة وحمايتها أولوية وطنية في المملكة العربية السعودية."
+    "en": "The facilities a country depends on. Protecting them is a national priority in the Kingdom of Saudi Arabia.",
+    "ar": "المنشآت التي تعتمد عليها الدولة، وحمايتها أولوية وطنية في المملكة العربية السعودية."
    },
    "ref": "otcc"
   }

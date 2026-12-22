@@ -109,7 +109,7 @@
    "title_en": "System and Processing Facilities Protection",
    "title_ar": "حماية الأنظمة ومرافق المعالجة",
    "objective_en": "To ensure the protection of OT/ICS systems and processing facilities, including workstations, servers and Safety Instrumented Systems, against cyber risks.",
-   "objective_ar": "حماية أنظمة الأنظمة التشغيلية ومرافق معالجتها بما فيها أنظمة السلامة من المخاطر السيبرانية."
+   "objective_ar": "حماية الأنظمة التشغيلية ومرافق معالجتها من المخاطر السيبرانية، ومنها محطات العمل والخوادم وأنظمة السلامة."
   },
   {
    "id": "2-4",
@@ -125,7 +125,7 @@
    "title_en": "Mobile Devices Security",
    "title_ar": "أمن الأجهزة المحمولة",
    "objective_en": "To ensure the protection of mobile devices from cyber risks and the secure handling of the organization's sensitive data.",
-   "objective_ar": "حماية الأجهزة المحمولة من المخاطر السيبرانية وضمان التعامل الآمن مع البيانات الحساسة."
+   "objective_ar": "حماية الأجهزة المحمولة من المخاطر السيبرانية، والتعامل الآمن مع بيانات الجهة الحساسة."
   },
   {
    "id": "2-6",
@@ -141,7 +141,7 @@
    "title_en": "Cryptography",
    "title_ar": "التشفير",
    "objective_en": "To ensure the proper and efficient use of cryptography to protect information assets as per organizational policies and procedures, and related laws and regulations.",
-   "objective_ar": "الاستخدام السليم والفعّال للتشفير لحماية أصول المعلومات."
+   "objective_ar": "استخدام التشفير استخداما سليما وفعالا لحماية أصول المعلومات."
   },
   {
    "id": "2-8",
@@ -149,7 +149,7 @@
    "title_en": "Backup and Recovery Management",
    "title_ar": "إدارة النسخ الاحتياطي والاسترجاع",
    "objective_en": "To ensure the protection of the organization's data and information, including systems and software configurations, from cyber risks.",
-   "objective_ar": "حماية بيانات الجهة وأنظمتها وإعداداتها من المخاطر السيبرانية عبر النسخ الاحتياطي."
+   "objective_ar": "حماية بيانات الجهة وأنظمتها وإعداداتها من المخاطر السيبرانية بالنسخ الاحتياطي."
   },
   {
    "id": "2-9",
@@ -157,7 +157,7 @@
    "title_en": "Vulnerabilities Management",
    "title_ar": "إدارة الثغرات",
    "objective_en": "To ensure timely detection and effective remediation of technical vulnerabilities to prevent or minimize the probability of exploiting them to launch cyber-attacks.",
-   "objective_ar": "الاكتشاف المبكر للثغرات التقنية ومعالجتها لمنع استغلالها."
+   "objective_ar": "اكتشاف الثغرات التقنية مبكرا ومعالجتها لمنع استغلالها."
   },
   {
    "id": "2-10",
@@ -165,7 +165,7 @@
    "title_en": "Penetration Testing",
    "title_ar": "اختبار الاختراق",
    "objective_en": "To assess and evaluate the efficiency of the organization's cybersecurity defenses through simulated cyber-attacks to discover unknown weaknesses in the technical infrastructure.",
-   "objective_ar": "تقييم كفاءة الدفاعات عبر هجمات محاكاة لاكتشاف نقاط الضعف الخفية."
+   "objective_ar": "قياس كفاءة الدفاعات بهجمات تحاكي الحقيقية، لكشف نقاط ضعف غير معروفة في البنية التقنية."
   },
   {
    "id": "2-11",
@@ -173,7 +173,7 @@
    "title_en": "Cybersecurity Event Logs and Monitoring Management",
    "title_ar": "إدارة سجلات أحداث الأمن السيبراني ومراقبتها",
    "objective_en": "To ensure timely collection, analysis, and monitoring of cybersecurity events for early detection of potential cyber-attacks.",
-   "objective_ar": "جمع أحداث الأمن السيبراني وتحليلها ومراقبتها للاكتشاف المبكر للهجمات."
+   "objective_ar": "جمع أحداث الأمن السيبراني وتحليلها ومراقبتها لاكتشاف الهجمات مبكرا."
   },
   {
    "id": "2-12",
@@ -181,7 +181,7 @@
    "title_en": "Cybersecurity Incident and Threat Management",
    "title_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
    "objective_en": "To ensure timely identification, detection, effective management, and handling of cybersecurity incidents and threats to protect OT/ICS operations.",
-   "objective_ar": "الاكتشاف الفوري لحوادث الأمن السيبراني وتهديداته والتعامل معها لحماية تشغيل الأنظمة التشغيلية."
+   "objective_ar": "اكتشاف حوادث الأمن السيبراني وتهديداته في وقتها، والتعامل معها لحماية عمل الأنظمة التشغيلية."
   },
   {
    "id": "2-13",

@@ -7,7 +7,7 @@
       "range": "Level 4",
       "desc": {
         "en": "Business systems, email and internet access, kept apart from the plant network.",
-        "ar": "أنظمة الأعمال والبريد والوصول إلى الإنترنت وتبقى معزولة عن شبكة المحطة."
+        "ar": "أنظمة الأعمال والبريد والإنترنت، وهي معزولة عن شبكة المحطة."
       },
       "assets": [
         {
@@ -15,44 +15,44 @@
           "ar": "تطبيقات الأعمال"
         },
         {
-          "en": "Corporate email",
-          "ar": "البريد المؤسسي"
+          "en": "Company email",
+          "ar": "بريد الموظفين"
         }
       ]
     },
     {
       "id": "L35",
       "en": "Industrial demilitarized zone",
-      "ar": "المنطقة الصناعية منزوعة السلاح",
+      "ar": "المنطقة المحايدة الصناعية",
       "range": "Level 3.5",
       "desc": {
-        "en": "A broker layer where any traffic between the enterprise and the plant must stop and be inspected.",
-        "ar": "طبقة وسيطة يجب أن تتوقف عندها أي حركة بين المؤسسة والمحطة وأن تُفحص."
+        "en": "Everything that passes between the enterprise and the plant stops here and is inspected.",
+        "ar": "هنا يتوقف كل ما يمر بين شبكة المؤسسة والمحطة ويفحص."
       },
       "assets": [
         {
           "en": "Remote access gateway",
-          "ar": "بوابة الوصول عن بُعد"
+          "ar": "بوابة الوصول عن بعد"
         },
         {
-          "en": "Data broker and patch relay",
-          "ar": "وسيط البيانات ومرحّل التحديثات"
+          "en": "Relay for data and patches",
+          "ar": "وسيط نقل البيانات والتحديثات"
         }
       ]
     },
     {
       "id": "L3",
       "en": "Site operations",
-      "ar": "عمليات الموقع",
+      "ar": "إدارة التشغيل",
       "range": "Level 3",
       "desc": {
-        "en": "Plant wide servers that keep history, engineering and scheduling for the site.",
-        "ar": "خوادم على مستوى المحطة تحفظ السجل والهندسة والجدولة للموقع."
+        "en": "Servers for the whole plant: the history of its readings, engineering and scheduling.",
+        "ar": "خوادم تخدم المحطة كلها، وفيها سجل القراءات والأعمال الهندسية والجدولة."
       },
       "assets": [
         {
           "en": "Data historian",
-          "ar": "مؤرّخ البيانات"
+          "ar": "خادم البيانات التاريخية"
         },
         {
           "en": "Engineering workstation",
@@ -66,13 +66,13 @@
       "ar": "الإشراف والتحكم",
       "range": "Level 2",
       "desc": {
-        "en": "The operator consoles and the supervisory control that give the control room its live view of the plant.",
-        "ar": "شاشات المشغّل ونظام الإشراف والتحكم التي تمنح غرفة التحكم رؤيتها الحية للمحطة."
+        "en": "The consoles and servers through which the control room sees the plant at work.",
+        "ar": "الشاشات والخوادم التي ترى منها غرفة التحكم المحطة وهي تعمل."
       },
       "assets": [
         {
           "en": "Operator consoles",
-          "ar": "شاشات المشغّل"
+          "ar": "شاشات المشغلين"
         },
         {
           "en": "Supervisory control server",
@@ -83,20 +83,20 @@
     {
       "id": "L1",
       "en": "Local control",
-      "ar": "التحكم المحلي",
+      "ar": "وحدات التحكم",
       "range": "Level 1",
       "desc": {
-        "en": "The controllers and the safety system that run the process directly, and the safety system belongs in a zone of its own.",
-        "ar": "أجهزة التحكم ونظام السلامة التي تشغّل العملية مباشرة ويجب أن يكون نظام السلامة في منطقة خاصة به."
+        "en": "The controllers and the safety system that run the process directly. The safety system belongs in a zone of its own.",
+        "ar": "وحدات التحكم ونظام السلامة التي تدير العملية مباشرة، ويجب أن يكون نظام السلامة في منطقة مستقلة."
       },
       "assets": [
         {
-          "en": "Reverse osmosis and pump controllers",
-          "ar": "أجهزة تحكم التناضح والمضخات"
+          "en": "Controllers of the osmosis trains and pumps",
+          "ar": "وحدات التحكم في التناضح والمضخات"
         },
         {
-          "en": "Safety system controller",
-          "ar": "متحكم نظام السلامة"
+          "en": "Safety controller",
+          "ar": "وحدة تحكم نظام السلامة"
         }
       ]
     },
@@ -106,17 +106,17 @@
       "ar": "الأجهزة الميدانية",
       "range": "Level 0",
       "desc": {
-        "en": "The sensors and valves in the field that measure the process and move it.",
-        "ar": "المجسات والصمامات في الميدان التي تقيس العملية وتحركها."
+        "en": "The sensors that measure the process and the valves that move it.",
+        "ar": "المستشعرات التي تقيس العملية والصمامات التي تحركها."
       },
       "assets": [
         {
           "en": "Dosing pumps and analyzers",
-          "ar": "مضخات الجرعات والمحللات"
+          "ar": "مضخات الجرعات وأجهزة التحليل"
         },
         {
           "en": "Valves and actuators",
-          "ar": "الصمامات والمشغّلات"
+          "ar": "الصمامات ومشغلاتها"
         }
       ]
     }
@@ -125,7 +125,7 @@
     {
       "id": "FR1",
       "en": "Identification and authentication control",
-      "ar": "ضبط الهوية والمصادقة"
+      "ar": "تحديد الهوية والمصادقة"
     },
     {
       "id": "FR2",

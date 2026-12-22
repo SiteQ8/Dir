@@ -10,10 +10,10 @@
       ],
       "cost": 6,
       "en": "Phishing defense and awareness",
-      "ar": "الدفاع ضد التصيّد والتوعية",
+      "ar": "الحماية من التصيد وتوعية الموظفين",
       "desc": {
-        "en": "Filters malicious mail and links and trains the staff who touch plant systems to spot them.",
-        "ar": "يرشّح البريد والروابط الخبيثة ويدرّب من يتعامل مع أنظمة المحطة على كشفها."
+        "en": "Filters malicious mail and links, and teaches the people who touch plant systems to spot them.",
+        "ar": "تصفية الرسائل والروابط الخبيثة، وتدريب من يتعامل مع أنظمة المحطة على ملاحظتها."
       },
       "blocks": [
         "s2_phish",
@@ -30,10 +30,10 @@
       ],
       "cost": 10,
       "en": "Multifactor remote access through a jump host",
-      "ar": "وصول عن بُعد متعدد العوامل عبر مضيف وسيط",
+      "ar": "وصول عن بعد بمصادقة متعددة العوامل وخادم قفز",
       "desc": {
-        "en": "Requires a second factor and a controlled jump host for every remote session into the plant.",
-        "ar": "يشترط عاملًا ثانيًا ومضيفًا وسيطًا مضبوطًا لكل جلسة وصول عن بُعد إلى المحطة."
+        "en": "Every remote session into the plant needs a second factor and goes through one controlled jump host.",
+        "ar": "تحتاج كل جلسة عن بعد إلى عامل تحقق ثان، وتمر بخادم قفز واحد مضبوط."
       },
       "blocks": [
         "s1_access"
@@ -48,11 +48,11 @@
         "2-4-1"
       ],
       "cost": 12,
-      "en": "Enforced industrial demilitarized zone",
-      "ar": "منطقة صناعية منزوعة السلاح مُلزمة",
+      "en": "Industrial demilitarized zone",
+      "ar": "منطقة محايدة صناعية",
       "desc": {
-        "en": "Stops all enterprise traffic at a broker so nothing reaches the plant network directly.",
-        "ar": "يوقف كل حركة المؤسسة عند وسيط حتى لا يصل شيء إلى شبكة المحطة مباشرة."
+        "en": "Stops all enterprise traffic at a relay, so nothing reaches the plant network directly.",
+        "ar": "توقف كل ما يأتي من شبكة المؤسسة عند وسيط، فلا يصل شيء إلى شبكة المحطة مباشرة."
       },
       "blocks": [
         "s1_pivot"
@@ -70,10 +70,10 @@
       ],
       "cost": 10,
       "en": "Network segmentation between levels",
-      "ar": "تقسيم الشبكة بين المستويات",
+      "ar": "تجزئة الشبكة بين المستويات",
       "desc": {
-        "en": "Separates the control levels so a foothold in one does not open the rest.",
-        "ar": "يفصل مستويات التحكم حتى لا يفتح موطئ قدم في أحدها بقية المستويات."
+        "en": "Separates the control levels, so a foothold in one does not open the rest.",
+        "ar": "تفصل مستويات التحكم، فمن دخل أحدها لا تفتح له البقية."
       },
       "blocks": [
         "s1_pivot",
@@ -91,10 +91,10 @@
       ],
       "cost": 8,
       "en": "Least privilege on control accounts",
-      "ar": "أقل امتياز لحسابات التحكم",
+      "ar": "الحد الأدنى من الصلاحيات لحسابات التحكم",
       "desc": {
-        "en": "Limits each account to what it needs so a stolen login cannot command the process.",
-        "ar": "يقصر كل حساب على ما يحتاجه حتى لا يستطيع دخول مسروق أن يأمر العملية."
+        "en": "Gives each account only what it needs, so a stolen login cannot command the process.",
+        "ar": "يأخذ كل حساب ما يحتاج إليه فقط، فلا يستطيع حساب مسروق أن يأمر العملية."
       },
       "blocks": [
         "s1_hmi"
@@ -110,10 +110,10 @@
       ],
       "cost": 10,
       "en": "Application allowlisting on the historian and engineering workstation",
-      "ar": "قائمة السماح للتطبيقات على المؤرّخ ومحطة العمل الهندسية",
+      "ar": "قائمة السماح للتطبيقات على خادم البيانات التاريخية ومحطة العمل الهندسية",
       "desc": {
-        "en": "Lets only approved software run on the servers attackers use as a bridge into the plant.",
-        "ar": "يسمح بتشغيل البرامج المعتمدة فقط على الخوادم التي يتخذها المهاجمون جسرًا إلى المحطة."
+        "en": "Only approved software runs on the machines attackers use as a bridge into the plant.",
+        "ar": "لا يعمل إلا المعتمد من البرامج على الأجهزة التي يتخذها المهاجمون جسرا إلى المحطة."
       },
       "blocks": [
         "s2_ews",
@@ -131,10 +131,10 @@
       ],
       "cost": 7,
       "en": "Patching and hardening of operations hosts",
-      "ar": "تحديث وتحصين خوادم العمليات",
+      "ar": "تحديث خوادم التشغيل وتحصينها",
       "desc": {
-        "en": "Closes the known weaknesses that let malware take and hold the operations servers.",
-        "ar": "يغلق الثغرات المعروفة التي تتيح للبرمجيات الخبيثة السيطرة على خوادم العمليات والبقاء فيها."
+        "en": "Closes the known weaknesses through which malware takes the operations servers and stays on them.",
+        "ar": "يسد الثغرات المعروفة التي تدخل منها البرمجيات الخبيثة إلى خوادم التشغيل وتبقى فيها."
       },
       "blocks": [
         "s4_spread"
@@ -150,10 +150,10 @@
       ],
       "cost": 9,
       "en": "Endpoint detection on operations hosts",
-      "ar": "كشف الطرفيات على خوادم العمليات",
+      "ar": "كشف التهديدات على خوادم التشغيل",
       "desc": {
-        "en": "Watches the operations hosts for the behavior of malware and stops it early.",
-        "ar": "يراقب خوادم العمليات بحثًا عن سلوك البرمجيات الخبيثة ويوقفها مبكرًا."
+        "en": "Watches the operations hosts for what malware does, and stops it early.",
+        "ar": "يراقب خوادم التشغيل بحثا عن سلوك البرمجيات الخبيثة، ويوقفها مبكرا."
       },
       "blocks": [
         "s2_ews"
@@ -172,10 +172,10 @@
       ],
       "cost": 12,
       "en": "Safety system in its own isolated zone",
-      "ar": "نظام السلامة في منطقة معزولة خاصة به",
+      "ar": "نظام السلامة في منطقة معزولة",
       "desc": {
-        "en": "Keeps the safety system on a separate zone that the control network cannot reach.",
-        "ar": "يبقي نظام السلامة على منطقة منفصلة لا تصل إليها شبكة التحكم."
+        "en": "Keeps the safety system in a separate zone that the control network cannot reach.",
+        "ar": "يبقى نظام السلامة في منطقة منفصلة لا تصل إليها شبكة التحكم."
       },
       "blocks": [
         "s2_reach_sis"
@@ -191,10 +191,10 @@
       ],
       "cost": 6,
       "en": "Safety controller key switch left in run",
-      "ar": "مفتاح متحكم السلامة مثبّت على وضع التشغيل",
+      "ar": "مفتاح وحدة السلامة على وضع التشغيل",
       "desc": {
-        "en": "A physical key that must be turned before the safety logic can be changed, kept in run.",
-        "ar": "مفتاح مادي يجب إدارته قبل تغيير منطق السلامة ويبقى على وضع التشغيل."
+        "en": "A physical key has to be turned before the safety logic can be changed, and it stays in run.",
+        "ar": "مفتاح في الجهاز نفسه لا يتغير برنامج السلامة إلا بإدارته، ويبقى على وضع التشغيل."
       },
       "blocks": [
         "s2_reprogram"
@@ -210,10 +210,10 @@
       ],
       "cost": 9,
       "en": "Reading integrity and sensor cross check",
-      "ar": "سلامة القراءات والمطابقة بين المجسات",
+      "ar": "مطابقة القراءات بين المستشعرات",
       "desc": {
-        "en": "Cross checks readings against independent sensors so a faked board value is caught.",
-        "ar": "يطابق القراءات مع مجسات مستقلة حتى تُكشف أي قيمة مزيفة على الشاشة."
+        "en": "Compares readings with independent sensors, so a faked value on the screen is caught.",
+        "ar": "تقارن القراءات بمستشعرات مستقلة، فتنكشف أي قيمة مزيفة على الشاشة."
       },
       "blocks": [
         "s3_mitm",
@@ -232,8 +232,8 @@
       "en": "Operational technology network monitoring",
       "ar": "مراقبة شبكة التقنيات التشغيلية",
       "desc": {
-        "en": "Learns the normal plant traffic and raises an alert when a command or flow is out of place.",
-        "ar": "يتعلم حركة المحطة الطبيعية ويطلق تنبيهًا عندما يخرج أمر أو تدفق عن مكانه."
+        "en": "Learns the normal traffic of the plant, and raises an alert when a command or a flow is out of place.",
+        "ar": "تتعلم الحركة المعتادة في شبكة المحطة، وتنبه عند كل أمر أو اتصال في غير محله."
       },
       "blocks": [],
       "detects": [
@@ -253,10 +253,10 @@
       ],
       "cost": 9,
       "en": "Intrusion detection with industrial signatures",
-      "ar": "كشف الاختراق بتواقيع صناعية",
+      "ar": "كشف الاختراق ببصمات الهجمات الصناعية",
       "desc": {
-        "en": "Matches traffic against known industrial attack patterns so a reach for the controllers is seen.",
-        "ar": "يطابق الحركة مع أنماط الهجوم الصناعية المعروفة حتى يُرى أي وصول إلى أجهزة التحكم."
+        "en": "Compares the traffic with known attacks on industrial systems, so a reach for the controllers is seen.",
+        "ar": "يقارن حركة الشبكة بهجمات صناعية معروفة، فتظهر كل محاولة للوصول إلى وحدات التحكم."
       },
       "blocks": [],
       "detects": [
@@ -274,13 +274,14 @@
       ],
       "cost": 8,
       "en": "Offline and tested backups",
-      "ar": "نسخ احتياطية غير متصلة ومختبرة",
+      "ar": "نسخ احتياطية مجربة ومفصولة عن الشبكة",
       "desc": {
-        "en": "Keeps clean copies apart from the network so operations can be restored after encryption.",
-        "ar": "يحفظ نسخًا نظيفة بعيدًا عن الشبكة حتى تُستعاد العمليات بعد التشفير."
+        "en": "Keeps clean copies off the network, so operations can be restored after encryption.",
+        "ar": "نسخ سليمة محفوظة بعيدا عن الشبكة، يستعاد منها التشغيل بعد التشفير."
       },
       "blocks": [],
-      "detects": [
+      "detects": [],
+      "recovers": [
         "s4_encrypt"
       ]
     },
@@ -292,11 +293,11 @@
         "2-11-1"
       ],
       "cost": 7,
-      "en": "Central logging to the security operations centre",
-      "ar": "تسجيل مركزي إلى مركز عمليات الأمن",
+      "en": "Central logging to the security operations center",
+      "ar": "تجميع السجلات في مركز العمليات الأمنية",
       "desc": {
-        "en": "Sends logs to the security operations centre so early moves are visible and can be reported.",
-        "ar": "يرسل السجلات إلى مركز عمليات الأمن حتى تُرى التحركات المبكرة ويمكن الإبلاغ عنها."
+        "en": "Sends logs to the security operations center, so early moves are seen and can be reported.",
+        "ar": "ترسل السجلات إلى مركز العمليات الأمنية، فتظهر التحركات من أولها ويمكن الإبلاغ عنها."
       },
       "blocks": [],
       "detects": [

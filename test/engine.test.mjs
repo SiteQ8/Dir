@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadBundle } from './helpers.mjs';
-import { planScenario, posture, summarize, runToEnd, searchGlossary, validateEnabled } from '../docs/assets/core.js';
+import { index, planScenario, posture, summarize, runToEnd, searchGlossary, validateEnabled } from '../docs/assets/core.js';
 
 const b = loadBundle();
 const ALL = b.controls.controls.map((c) => c.id);
@@ -79,6 +79,18 @@ test('summarize counts stopped attacks and possible releases', () => {
   const all = summarize(b, ALL);
   assert.equal(all.stopped, b.scenarios.scenarios.length);
   assert.equal(all.release, 0);
+});
+
+test('a reading keeps its unit of measure', () => {
+  assert.equal(index(b).vmeta.get('hp_pressure').unit, 'bar');
+  assert.equal(index(b).vmeta.get('hp_pressure').owner, 'hpp');
+});
+
+test('backups restore the plant and never count as detection', () => {
+  const plan = planScenario(b, 'ransomware-ops', ['backups']);
+  assert.equal(plan.outcome, 'disruption');
+  assert.equal(plan.detected, false);
+  assert.deepEqual(index(b).controls.get('backups').recovers, ['s4_encrypt']);
 });
 
 test('the simulation is deterministic for a given seed', () => {

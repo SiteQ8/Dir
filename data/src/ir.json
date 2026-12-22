@@ -5,8 +5,8 @@
       "en": "Prepare",
       "ar": "الاستعداد",
       "desc": {
-        "en": "Have the people, the plan and the tools ready before an incident.",
-        "ar": "جهّز الأشخاص والخطة والأدوات قبل وقوع الحادث."
+        "en": "Have the people, the plan and the tools in place before anything happens.",
+        "ar": "جهز الناس والخطة والأدوات قبل أن يقع شيء."
       }
     },
     {
@@ -14,8 +14,8 @@
       "en": "Detect and report",
       "ar": "الكشف والإبلاغ",
       "desc": {
-        "en": "See the incident, record it and report a critical incident to the National Cybersecurity Authority.",
-        "ar": "اكشف الحادث وسجّله وأبلغ الهيئة الوطنية للأمن السيبراني بالحادث الحرج."
+        "en": "See the incident, record it and report a critical one to the National Cybersecurity Authority.",
+        "ar": "اكشف الحادثة وسجلها، وأبلغ الهيئة الوطنية للأمن السيبراني إن كانت حرجة."
       }
     },
     {
@@ -23,8 +23,8 @@
       "en": "Assess and triage",
       "ar": "التقييم والفرز",
       "desc": {
-        "en": "Judge the reach and the severity and set the priority.",
-        "ar": "قدّر مدى الحادث وشدته وحدد الأولوية."
+        "en": "Judge how far it reached and how serious it is, and set the priority.",
+        "ar": "قدر مدى الحادثة وخطورتها، وحدد الأولوية."
       }
     },
     {
@@ -32,8 +32,8 @@
       "en": "Contain",
       "ar": "الاحتواء",
       "desc": {
-        "en": "Stop the incident spreading and protect the process and the safety system.",
-        "ar": "امنع انتشار الحادث واحمِ العملية ونظام السلامة."
+        "en": "Stop it spreading, and protect the process and the safety system.",
+        "ar": "امنع اتساعها، واحم عمل المحطة ونظام السلامة."
       }
     },
     {
@@ -42,7 +42,7 @@
       "ar": "الاستئصال",
       "desc": {
         "en": "Remove the attacker and the cause from every affected system.",
-        "ar": "أزل المهاجم والسبب من كل نظام متأثر."
+        "ar": "أخرج المهاجم وأزل السبب من كل نظام متأثر."
       }
     },
     {
@@ -50,17 +50,17 @@
       "en": "Recover",
       "ar": "التعافي",
       "desc": {
-        "en": "Restore clean systems and return the plant to a safe normal.",
-        "ar": "استعد الأنظمة النظيفة وأعد المحطة إلى وضع طبيعي آمن."
+        "en": "Restore clean systems and bring the plant safely back to normal.",
+        "ar": "استعد الأنظمة من نسخ سليمة، وأعد المحطة إلى وضعها الطبيعي بأمان."
       }
     },
     {
       "id": "postincident",
       "en": "After the incident",
-      "ar": "ما بعد الحادث",
+      "ar": "بعد الحادثة",
       "desc": {
-        "en": "Learn from the incident and close the gaps it revealed.",
-        "ar": "تعلّم من الحادث وأغلق الثغرات التي كشفها."
+        "en": "Learn from it and close the gaps it showed.",
+        "ar": "تعلم مما جرى، وسد الثغرات التي ظهرت."
       }
     }
   ]
