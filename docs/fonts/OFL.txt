@@ -1,6 +1,5 @@
-Kufam: Copyright 2019 The Kufam Project Authors (https://github.com/originaltype/kufam)
 Instrument Sans: Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
-Noto Sans Arabic: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+Noto Kufi Arabic: Copyright 2019-2022 Google LLC. All Rights Reserved.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

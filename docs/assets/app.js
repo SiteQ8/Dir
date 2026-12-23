@@ -68,10 +68,12 @@ function applyChrome() {
   document.querySelectorAll('[data-t]').forEach((n) => { n.textContent = t(n.getAttribute('data-t')); });
 }
 
+// On a wide screen the tabs stand one under the other beside the view, on a narrow one in a row above it.
+const beside = () => getComputedStyle($('tablist')).flexDirection === 'column';
 function openTab(id) {
   S.tab = id;
   render();
-  const y = document.querySelector('.masthead').offsetHeight;
+  const y = beside() ? 0 : document.querySelector('.masthead').offsetHeight;
   if (window.scrollY > y) window.scrollTo({ top: y, behavior: 'auto' });
 }
 function renderTabs() {
@@ -79,9 +81,11 @@ function renderTabs() {
   if (!bar.children.length) {
     for (const id of TABS) bar.append(el('button', { class: 'tab', role: 'tab', id: `tab-${id}`, type: 'button', 'aria-controls': 'panels', onclick: () => openTab(id) }));
     bar.addEventListener('keydown', (e) => {
+      const down = beside() ? { ArrowDown: 1, ArrowUp: -1 }[e.key] : 0;
       const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-      if (!step) return;
-      const move = S.lang === 'ar' ? -step : step;
+      if (!down && !step) return;
+      if (down) e.preventDefault();
+      const move = down || (S.lang === 'ar' ? -step : step);
       openTab(TABS[(TABS.indexOf(S.tab) + move + TABS.length) % TABS.length]);
       $(`tab-${S.tab}`).focus();
     });

@@ -17,4 +17,4 @@ The range is built on public documents, and the text in it is our own.
 
 ## Fonts
 
-Kufam, Instrument Sans and Noto Sans Arabic are licensed under the SIL Open Font License, Version 1.1. See docs/fonts/OFL.txt.
+Noto Kufi Arabic and Instrument Sans are licensed under the SIL Open Font License, Version 1.1. See docs/fonts/OFL.txt.
